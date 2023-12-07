@@ -1,9 +1,11 @@
 
-![768px-Firebase_Logo svg](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/58e6e337-99cd-4b9a-be7a-3614b11dce04)
+![768px-Firebase_Logo svg](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/a464aa62-2d88-4645-9873-d42bcebf4ea9)
+
+
 
 (https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/a9b11a06-2bbe-4e11-8953-9ec62ab04c81)
 
-![firebase_logo_icon_171157](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/6e3f1db1-1889-4c68-8834-56bf106bc8e3)
+
 
 
 Firebase bietet eine Vielzahl von Funktionen, die es zu einem attraktiven Backend-as-a-Service (BaaS) und Mobile-Backend-as-a-Service (MBaaS) machen. Hier sind einige Vorteile von Firebase im Vergleich zu anderen Anbietern:
