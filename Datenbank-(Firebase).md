@@ -65,3 +65,18 @@ Firebase Realtime Database hat in der Vergangenheit Einschränkungen bei Transak
 
 6. **Kosten:**
 Die Kostenstruktur zwischen MongoDB und Firebase kann je nach Nutzungsszenario variieren. Firebase bietet einen nutzungsabhängigen Preismodell, während MongoDB typischerweise nach Kapazität (z. B. Speicher und CPU) abgerechnet wird. Je nach den Anforderungen Ihres Projekts kann die Kostenstruktur unterschiedlich ausfallen.
+
+# Entscheidung
+Die Wahl zwischen MongoDB und Firebase hängt stark von den spezifischen Anforderungen und Zielen eines Projekts ab. Wenn Einfachheit und eine integrierte Plattform für die Entwicklung von Web- und Mobilanwendungen im Vordergrund stehen, könnte Firebase die bevorzugte Wahl sein. Firebase bietet nicht nur eine Echtzeit-Datenbank, sondern auch eine Vielzahl von Funktionen wie Authentifizierung, Cloud Functions und Hosting, was die Entwicklung und Skalierung von Anwendungen erleichtert.
+
+Die automatische Skalierung und das Management des Datenbankverkehrs machen Firebase besonders attraktiv für Anwendungen mit variabler Last. Die einfache Handhabung von Skalierungsvorgängen kann die Entwicklungszeit verkürzen und die Ressourcen effizienter nutzen.
+
+In Bezug auf die Datenmodellflexibilität ist MongoDB mit seinem dokumentenorientierten Ansatz besser geeignet, wenn sich die Anforderungen an das Datenmodell im Laufe der Zeit ändern können. MongoDB erfordert jedoch möglicherweise mehr Konfiguration und Wartung.
+
+Die leistungsstarken Abfragemöglichkeiten von MongoDB machen sie ideal für Anwendungen, die komplexe Abfragen und Analysen erfordern. Firebase Realtime Database mag in dieser Hinsicht etwas beschränkter sein, aber Firestore bietet verbesserte Abfragemöglichkeiten.
+
+Transaktionen könnten ein entscheidender Faktor sein, wenn komplexe Transaktionen erforderlich sind. MongoDB bietet hier mehr Möglichkeiten im Vergleich zur Vergangenheit, während Firestore in Firebase verbesserte Unterstützung für Transaktionen bietet.
+
+Die Kostenstruktur spielt ebenfalls eine Rolle. Firebase basiert auf einem nutzungsabhängigen Preismodell, während MongoDB nach Kapazität abgerechnet wird. Die genaue Kostenstruktur hängt von den spezifischen Anforderungen des Projekts ab.
+
+Letztendlich wurde sich für Firebase entschieden, was darauf hindeutet, dass die integrierte Plattform, die automatische Skalierung und andere Funktionen von Firebase besser zu den spezifischen Anforderungen des Projekts passen.
