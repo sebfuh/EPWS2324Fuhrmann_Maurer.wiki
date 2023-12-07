@@ -15,27 +15,7 @@ Firebase bietet eine Vielzahl von Funktionen, die es zu einem attraktiven Backen
 9. **Automatisches Skalieren:** Firebase skaliert automatisch, um den Anforderungen Ihrer Anwendung gerecht zu werden. Dies ermöglicht eine einfache Skalierbarkeit, ohne dass Sie sich um die Infrastruktur kümmern müssen.
 10. **Kostenloses Nutzungskontingent:** Firebase bietet ein großzügiges kostenloses Nutzungskontingent, was besonders für kleinere Projekte oder Entwickler mit begrenztem Budget attraktiv ist.
 
-
-# Vergleich der Datenbanken
-1. **Komplexität:**
-MongoDB ist eine eigenständige Datenbank, während Firebase eine vollständige Plattform für die Entwicklung von Web- und Mobilanwendungen bietet. Firebase umfasst nicht nur die Echtzeit-Datenbank, sondern auch Funktionen wie Authentifizierung, Cloud Functions, Hosting und mehr. Wenn Sie nur eine einfache Datenbank benötigen, kann Firebase einfacher zu verwenden sein, während MongoDB mehr Konfiguration und Wartung erfordern könnte.
-
-2. **Skalierbarkeit:**
-Firebase bietet automatische Skalierung und Handhabung des Datenbankverkehrs auf der Grundlage der Anforderungen Ihrer Anwendung. MongoDB erfordert möglicherweise mehr manuelle Anpassungen und Skalierungsmanagement, insbesondere wenn Ihre Anwendung stark wächst.
-
-3. **Flexibilität des Datenmodells:**
-MongoDB ist eine dokumentenorientierte Datenbank, was bedeutet, dass Sie flexiblere Datenmodelle haben können. Firebase Realtime Database ist jedoch eine NoSQL-Datenbank mit einem JSON-Datenmodell, das möglicherweise nicht so flexibel ist wie das BSON-Format von MongoDB.
-
-4. **Abfragemöglichkeiten:**
-MongoDB bietet leistungsstarke Abfragefunktionen, die es Ihnen ermöglichen, komplexe Abfragen zu erstellen. Firebase Realtime Database hat weniger leistungsstarke Abfragemöglichkeiten im Vergleich zu MongoDB. Firebase Firestore, das als Alternative zu Realtime Database angeboten wird, bietet jedoch verbesserte Abfragemöglichkeiten.
-
-5. **Transaktionen:**
-Firebase Realtime Database hat in der Vergangenheit Einschränkungen bei Transaktionen gehabt. MongoDB hat zwar auch einige Einschränkungen bei komplexen Transaktionen, aber es bietet mehr Möglichkeiten für Transaktionen im Vergleich zu Firebase Realtime Database. Firestore, als Teil von Firebase, bietet verbesserte Unterstützung für Transaktionen im Vergleich zu Realtime Database.
-
-6. **Kosten:**
-Die Kostenstruktur zwischen MongoDB und Firebase kann je nach Nutzungsszenario variieren. Firebase bietet einen nutzungsabhängigen Preismodell, während MongoDB typischerweise nach Kapazität (z. B. Speicher und CPU) abgerechnet wird. Je nach den Anforderungen Ihres Projekts kann die Kostenstruktur unterschiedlich ausfallen.
-
-## MongoDB
+# MongoDB
 1. **Dokumentenorientiertes Modell:**
 MongoDB verwendet ein dokumentenorientiertes Datenmodell, bei dem Daten in BSON (Binary JSON)-Dokumenten gespeichert werden. Dies erlaubt eine flexible und hierarchische Struktur, was besonders vorteilhaft ist, wenn sich die Anforderungen an das Datenmodell im Laufe der Zeit ändern.
 
@@ -65,3 +45,23 @@ MongoDB passt gut zu agilen Entwicklungspraktiken, da es einfacher ist, Änderun
 
 10. **Integrationsmöglichkeiten:**
 MongoDB lässt sich gut in moderne Anwendungsstapel und Frameworks integrieren. Es bietet offizielle Treiber für viele Programmiersprachen und Frameworks.
+
+
+# Vergleich der Datenbanken
+1. **Komplexität:**
+MongoDB ist eine eigenständige Datenbank, während Firebase eine vollständige Plattform für die Entwicklung von Web- und Mobilanwendungen bietet. Firebase umfasst nicht nur die Echtzeit-Datenbank, sondern auch Funktionen wie Authentifizierung, Cloud Functions, Hosting und mehr. Wenn Sie nur eine einfache Datenbank benötigen, kann Firebase einfacher zu verwenden sein, während MongoDB mehr Konfiguration und Wartung erfordern könnte.
+
+2. **Skalierbarkeit:**
+Firebase bietet automatische Skalierung und Handhabung des Datenbankverkehrs auf der Grundlage der Anforderungen Ihrer Anwendung. MongoDB erfordert möglicherweise mehr manuelle Anpassungen und Skalierungsmanagement, insbesondere wenn Ihre Anwendung stark wächst.
+
+3. **Flexibilität des Datenmodells:**
+MongoDB ist eine dokumentenorientierte Datenbank, was bedeutet, dass Sie flexiblere Datenmodelle haben können. Firebase Realtime Database ist jedoch eine NoSQL-Datenbank mit einem JSON-Datenmodell, das möglicherweise nicht so flexibel ist wie das BSON-Format von MongoDB.
+
+4. **Abfragemöglichkeiten:**
+MongoDB bietet leistungsstarke Abfragefunktionen, die es Ihnen ermöglichen, komplexe Abfragen zu erstellen. Firebase Realtime Database hat weniger leistungsstarke Abfragemöglichkeiten im Vergleich zu MongoDB. Firebase Firestore, das als Alternative zu Realtime Database angeboten wird, bietet jedoch verbesserte Abfragemöglichkeiten.
+
+5. **Transaktionen:**
+Firebase Realtime Database hat in der Vergangenheit Einschränkungen bei Transaktionen gehabt. MongoDB hat zwar auch einige Einschränkungen bei komplexen Transaktionen, aber es bietet mehr Möglichkeiten für Transaktionen im Vergleich zu Firebase Realtime Database. Firestore, als Teil von Firebase, bietet verbesserte Unterstützung für Transaktionen im Vergleich zu Realtime Database.
+
+6. **Kosten:**
+Die Kostenstruktur zwischen MongoDB und Firebase kann je nach Nutzungsszenario variieren. Firebase bietet einen nutzungsabhängigen Preismodell, während MongoDB typischerweise nach Kapazität (z. B. Speicher und CPU) abgerechnet wird. Je nach den Anforderungen Ihres Projekts kann die Kostenstruktur unterschiedlich ausfallen.
