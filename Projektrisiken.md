@@ -1,5 +1,3 @@
-# Potentielle Risiken
-
 1. **Technologische Risiken:**
     - **Hardwarefehler:** Probleme mit der Scanner-Hardware könnten auftreten, was zu Ausfällen oder ungenauen Scans führt.
     - **Kompatibilitätsprobleme:** Schwierigkeiten bei der Integration des Scanners mit anderen Systemen oder Geräten in der Umgebung.
