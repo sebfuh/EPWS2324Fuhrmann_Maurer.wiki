@@ -2,12 +2,6 @@
 ![768px-Firebase_Logo svg](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/a464aa62-2d88-4645-9873-d42bcebf4ea9)
 
 
-
-(https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/a9b11a06-2bbe-4e11-8953-9ec62ab04c81)
-
-
-
-
 Firebase bietet eine Vielzahl von Funktionen, die es zu einem attraktiven Backend-as-a-Service (BaaS) und Mobile-Backend-as-a-Service (MBaaS) machen. Hier sind einige Vorteile von Firebase im Vergleich zu anderen Anbietern:
 
 1. **Einfache Integration:** Firebase bietet eine nahtlose Integration in verschiedene Plattformen, einschließlich iOS, Android, Web und Unity. Die SDKs sind gut dokumentiert und erleichtern die Implementierung von Funktionen in verschiedenen Anwendungen.
