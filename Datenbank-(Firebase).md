@@ -1,4 +1,6 @@
 
+![kisspng-firebase-software-development-kit-application-prog-best-5ac2960b8f3856 0988431215227018355866](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/a9b11a06-2bbe-4e11-8953-9ec62ab04c81)
+
 ![firebase_logo_icon_171157](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/6e3f1db1-1889-4c68-8834-56bf106bc8e3)
 
 
