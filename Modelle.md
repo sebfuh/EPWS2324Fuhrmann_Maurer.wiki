@@ -1,8 +1,9 @@
-# Deskriptives Domänenmodell
-![deskriptiv-domaenenmodell-snack-track](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/c5b25dd6-8cb2-49dc-b772-5ef7b84dff08)
+# Domänenmodelle 
+## Deskriptives Domänenmodell
+![epws2324Fuhrmann_Maurer-deskriptiv-domaenenmodell](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/b6d8c3ff-0d05-42c4-a584-a4143d0769c1)
 
-# Präskriptives Domänenmodell
-![praeskriptiv-domaenenmodell-snack-track](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/855de750-cdf3-4c53-82b2-3f3088450b37)
+## Präskriptives Domänenmodell
+![epws2324Fuhrmann_Maurer-praeskriptiv-domaenenmodell](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/18927872-5012-4772-a626-e1680892a36c)
 
 # Architekturmodell
 ![architekturmodell-snack-track](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/4ed309db-c78a-495e-825d-1ddc309c89ef)
