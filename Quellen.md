@@ -1,6 +1,7 @@
 # Literaturverzeichnis
 * Social Media Talk. (2015, Februar 04). Wie erstellt man Personas und wozu werden sie gebraucht. https://socialmedia- talk.com/personas-wie-werden-personas-erstellt-wozu-braucht-man-personas/ (aufgerufen am 26.10.2023)
 * DIN EN ISO 9241-210 (2020, März). https://www.perinorm.com/document.aspx. (aufgerufen am 24.10.2023)
+* Dr. Fleig, Jürgen. (k. D.) Was sind Stakeholder und was bedeutet der Stakeholder-Ansatz?. https://www.business-wissen.de/hb/was-sind-stakeholder-und-was-bedeutet-der-stakeholder-ansatz/. (aufgerufen am 26.10.2023)
 * https://firebase.google.com/?authuser=0
 * https://blog.back4app.com/de/firebase-erfolgsgeschichten/
 * https://www.mongodb.com/de-de/cloud/atlas/lp/try4
