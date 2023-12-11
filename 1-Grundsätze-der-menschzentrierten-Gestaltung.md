@@ -6,3 +6,13 @@ Für die Aufgabenstellung wurde mit Rücksicht auf die vorher gegangene Recherch
 [WS2324_FuhrmannMaurer_Stakeholder.pdf](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/files/13633589/WS2324_FuhrmannMaurer_Stakeholder.pdf)
 
 ![image](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/d72a3654-548f-4ff9-882f-3a9b34ad0aea)
+
+
+# Persona
+
+Unternehmen müssen die Bedürfnisse ihrer Zielgruppe kennen. Nur so können sie Lösungen für real vorhandene Probleme und Bedürfnisse entwickeln. Es gibt viele verschiedene Methoden, um die eigenen Kunden besser zu verstehen und in die unternehmerische Ausrichtung einzubeziehen (Ionos, 2019). Eine solche Methode ist das Erstellen von Personas. Eine Persona ist ein fiktiver Steckbrief, der bestimmte Merkmale aufweist, die für die Interaktion mit den publizierten Inhalten von Bedeutung sind. Somit können Überlegungen angestellt werden, welche Eigenschaften der mögliche Kunde haben könnte (Social Media Talk, 2015).
+[WS2324_FuhrmannMaurer_Persona.pdf](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/files/13633672/WS2324_FuhrmannMaurer_Persona.pdf)
+
+![image](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/235eeec3-ffa9-4997-87fa-40ce87868954)
+
+
