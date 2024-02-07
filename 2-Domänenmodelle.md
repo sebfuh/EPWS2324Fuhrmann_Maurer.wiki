@@ -1,7 +1,7 @@
 # Domänenmodelle 
 ## Deskriptives Domänenmodell
-![epws2324Fuhrmann_Maurer-deskriptiv-domaenenmodell](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/b6d8c3ff-0d05-42c4-a584-a4143d0769c1)
+![WS2324_Fuhrmann_Maurer_Deskriptives_Domaenenmodell](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/e344c60d-e04e-4517-89e3-997532ed73ec)
+
 
 ## Präskriptives Domänenmodell
-![epws2324Fuhrmann_Maurer-praeskriptiv-domaenenmodell](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/18927872-5012-4772-a626-e1680892a36c)
-
+![WS2324_Fuhrmann_Maurer_Praeskriptives_Domaenenmodell](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/assets/116002806/20bfe304-96ae-46ab-bc59-a1cc96808eaa)
