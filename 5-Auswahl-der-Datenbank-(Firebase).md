@@ -9,3 +9,7 @@ Der ESP32 kann direkt mit der Firebase verbunden werden, indem der gewünschte P
 ## MongoDB:
 Auch bei MongoDB ist eine direkte Verbindung mit dem ESP32 möglich. Es ist jedoch zu beachten, dass nur BSON-Dateien (Binary JSON) versendet werden können. Dies stellt im Prinzip kein Problem dar, erfordert jedoch eine zusätzliche Konvertierung der Daten in das BSON-Format.
 Ein wichtiger Aspekt bei der Verbindung mit MongoDB ist die Notwendigkeit, eine Portnummer anzugeben, über die die Kommunikation mit der Datenbank erfolgt. Standardmäßig wird MongoDB über den Port 27017 angesprochen. Dies könnte zu Problemen führen, da in manchen Netzwerken bestimmte Ports blockiert sein können. Das Hinzufügen von Portbeschränkungen könnte zusätzlichen Aufwand bei der Netzwerkkonfiguration bedeuten.
+
+
+## Entscheidung:
+Für dieses Projekt wurde die Firebase verwendet. Die direkte Verbindung zwischen Datenbank und ESP bieten zwar beide Datenbanken an, jedoch überwiegen die Vorteile der Firebase hierbei. Darunter ist beispielsweise die nicht benötigte Konvertierung der Daten in BSON-Format. Des weiteren wird bei der Einbindung der Firebase keine Portnummer benötigt, welche den möglichen Aufwand einer Netzwerkkonfiguration ausschließt. 
