@@ -24,6 +24,8 @@ Projekt Mitschriften in Notion: https://modern-oatmeal-3af.notion.site/Entwicklu
 
 [8 Projektrisiken](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/8-Projektrisiken)
 
-[9 Projektrisiken](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/8-Projektrisiken)
+[9 Proof of concepts](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/9-Proof-of-concepts)
+
+[10 Deployment](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/10-Deployment)
 
 [Quellen](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/Quellen)
