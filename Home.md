@@ -28,4 +28,6 @@ Projekt Mitschriften in Notion: https://modern-oatmeal-3af.notion.site/Entwicklu
 
 [10 Deployment](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/10-Deployment)
 
+[11 Betriebsanleitung](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/11-Betriebsanleitung)
+
 [Quellen](https://github.com/sebfuh/EPWS2324Fuhrmann_Maurer/wiki/Quellen)
