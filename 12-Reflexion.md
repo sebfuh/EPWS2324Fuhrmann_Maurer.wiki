@@ -17,7 +17,7 @@ Die prototypische Umsetzung erfolgte ohne größere Probleme. Die Grundfunktione
 
 Für den Posterslam wurde ein Poster mit InDesign erstellt. Ursprünglich sollte das Corporate Design der Medieninformatik verwendet werden. Aufgrund der Entwicklung eines eigenen Corporate Designs für das Projekt wurde das Poster jedoch im eigenen Design gestaltet, nach Absprache mit den Betreuern.
 
-
+Mit der Fertigstellung des funktionalen Prototyps schließt sich dieses Projekt. Der Prototyp steht als Ergebnis der iterativen Entwicklung und kontinuierlichen Anpassungen. Er erfüllt die geplanten Funktionen. Diese Etappe markiert den Abschluss, wobei die Umsetzung zwar noch Raum für Weiterentwicklungen lässt, aber zugleich die Fortschritte und den Einsatz des Teams verdeutlicht. Der Prototyp bildet somit einen realistischen Ausgangspunkt für mögliche zukünftige Entwicklungen und Implementierungen.
 
 
 
